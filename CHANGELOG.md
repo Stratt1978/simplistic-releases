@@ -1,0 +1,129 @@
+# Simplistic changelog
+
+What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
+
+## 1.39 (December 16, 2026)
+
+Send a game to your TV from the phone, ask for any score, and fixes for Silo, Send to TV and the mini guide.
+
+### New
+
+- **Send a game to the TV:** on a phone or tablet, tap a game in Sports or on the score ticker. Each channel now has a Send to TV icon at the end.
+- **Ask for a score:** in Search, say or type something like "what's the score of the Leafs game", "Leafs score" or "did the Bills win". The score and stats open on the right. It covers today's and yesterday's games.
+
+### Fixed
+
+- **Silo:** Start over now starts from the beginning instead of where you left off.
+- **Send to TV:** the code box and keyboard no longer disappear while you type the TV's code.
+- **Mini guide:** with the score ticker on, holding Up now stops on the category button instead of jumping past it to the scores.
+
+## 1.38 (December 15, 2026)
+
+One Android app for phones and TVs, actor pages, better Blu-ray movies, phone sign-in and ready-made themes.
+
+### New
+
+- **One Android file:** `-android.apk` works on phones, tablets, Android TV and Fire TV, and picks the right screens by itself. If a box opens with the wrong ones, change it in Settings, Startup and remote, Layout. The separate files are still here too.
+- **Actor and director pages:** choose someone from a movie or series page to read about them and see what else they're in. You can also search by name.
+- **Sign in with your phone:** when you add a playlist on a TV or computer, scan the code on the screen and type your login on your phone instead of with the remote. Your phone must be on the same Wi-Fi.
+- **Ready-made themes:** eight looks, one press each, in Settings, Look, Theme.
+- **Opening animation:** the two halves of the S lock together when the app starts. Any button or tap skips it, and you can turn it off in Settings, Look.
+
+### Better movies
+
+- **4K Blu-ray Dolby Vision:** on Android devices that can't play this type, you now get the HDR10 picture instead of a black screen.
+- **Bigger head start:** movies load more before they begin and keep more ready, for fewer pauses.
+- **Clearer sound and subtitle lists** on Android, such as "English · TrueHD 7.1" or "English · Forced".
+- **Silo:** Simplistic now only plays the original file, never a converted one.
+
+### Fixed
+
+- Updating no longer freezes the app on slow TV sticks while the file is handed over, and Android's install permission is asked for before the download.
+- The phone sign-in page used for media servers no longer sends your typed details back to the phone after a failed sign-in.
+- The remote's highlight no longer disappears after you change colours.
+
+There was no public 1.37. Its changes came out in this version.
+
+## 1.36 (December 15, 2026)
+
+A tidier Settings screen, and you can copy settings between your phone and TV.
+
+### New
+
+- **Settings:** now a short menu of 8 sections with one-line settings, so things are quicker to find. Nothing was removed.
+- **Copy settings between devices:** from the phone's Remote screen (or Settings, Accounts and backup), send your setup to a paired TV or laptop, or bring its settings to your phone. Tick what you want: favourites, theme, playback and recordings, sports and alerts, startup and remote buttons, hidden and reordered lists. Both devices need 1.36.
+- Playlist logins are never sent from a TV to a phone. Sound, frame rate and storage settings stay with each device.
+- **TV guide:** the small video now has a clear frame when your remote is on it.
+
+### Fixed
+
+- Copying your theme to a TV now includes transparency and background colour strength.
+
+## 1.35 (December 15, 2026)
+
+Channel and category lists now go round: past the last one comes the first.
+
+### New
+
+- **Remote:** press Up on the first channel to jump to the last, or Down on the last to jump to the first. Holding Down stops at the bottom. Hold Up at the top to reach the buttons above the list.
+- **Phones:** lists stop at the top and bottom, and your next swipe goes round.
+- It works in the TV guide, categories, the Live TV list, the channel list in the player, Movies and Series.
+- **Frames per second:** the info line in the player now shows how many fps the stream is running.
+
+## 1.34 (December 14, 2026)
+
+Fixes Windows crashing on start, and updates failing on some TV boxes.
+
+### Fixed
+
+- **Windows:** Simplistic could close by itself a few seconds after starting, on computers with certain sound devices. It now uses a different way to play sound through the same speakers. If 1.33 closes by itself on your computer, install a newer version by hand, because 1.33 can't update itself there.
+- **TV boxes (Shield and others):** Update could fail with "Cannot automatically move com.simplistic.player … to internal storage" when Simplistic was on a USB drive or card used as extra storage. Updates now stay wherever the app is. This takes effect from the update after this one; if the message shows now, move Simplistic to internal storage in the device's settings (Apps → Simplistic → Storage) and press Update again.
+
+## 1.33 (December 14, 2026)
+
+Voice sync, better soundbar sound, and fixes for VLC and TV backups.
+
+### New
+
+- **Voice sync:** if voices come before or after the lips, open Player options → Adjust voice sync. A thin bar at the bottom lets you move the sound earlier or later in 50 ms steps while you watch. It's remembered for each channel (and each movie). The starting value is in Settings → Playback → Voice sync.
+- **Soundbar sound (phone and TV):** Settings → Playback → Soundbar sound. Auto sends surround sound straight to a soundbar or receiver, and switches a channel to converted sound by itself if the soundbar can't play it. Always convert is for soundbars that stay silent.
+- **More channels have sound:** Simplistic now plays AC-3, E-AC-3 and DTS sound itself, so channels that showed "no audio track" on some devices now play.
+
+### Fixed
+
+- Switching a channel to VLC could get stuck on a black screen and keep restarting.
+- On TV boxes, Backup & restore said "You don't have an app for this". Backups now go in the Downloads folder there, and Restore lists them.
+- "Channel stopped, no backup to offer" no longer shows when you come back to the app, or for a short hiccup on a channel with no game (only if it's still stopped after 20 seconds).
+- Channels no longer restart by themselves while the phone's screen is off.
+
+## 1.32 (December 14, 2026)
+
+Check for updates any time from Settings.
+
+### New
+
+- **Check for updates:** at the bottom of Settings, under the version. It tells you if you're up to date, or lets you update straight away.
+
+## 1.31 (December 14, 2026)
+
+Sports preview, backup channels, expired-account screen and in-app updates.
+
+### New
+
+- **Update button:** from now on, new versions show a banner on the home screen. Choose Update to install, or Later.
+- **Sports preview:** the Sports tab has a live preview. Choosing a game opens its channels on the right while the preview keeps playing.
+- **Backup channels:** if a game's channel stops for 6 seconds, you get a list of that game's other channels (720p and up, best first) to pick from. You can change this in Settings → Sports.
+- **Expired account:** if your provider account has run out, every channel, movie and episode says so, with the date it ended.
+- Channels in the scores panel now say "Later" when the game hasn't started yet.
+
+### Fixed
+
+- Game stats close with one press of Back.
+- The score ticker shows all of the day's games.
+
+## 1.30 and earlier
+
+These came out before the releases page, and no full notes were kept. Two highlights:
+
+- **1.30:** the live scores panel, which slides in from the right while your channel keeps playing.
+- **1.29:** choose what the remote's buttons do when pressed or held, in Settings.
