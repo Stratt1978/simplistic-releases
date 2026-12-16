@@ -4,9 +4,10 @@ Download the newest version from **Releases** on the right.
 
 | Device | File |
 |---|---|
-| Phone or tablet | `-arm64-phone.apk` |
-| Android TV / Nvidia Shield | `-arm64-tv.apk` |
-| Fire TV or older 32-bit boxes | `-armv7-firetv.apk` |
+| Any Android phone, tablet or TV (all in one) | `-android.apk` |
+| Phone or tablet (smaller) | `-arm64-phone.apk` |
+| Android TV / Nvidia Shield (smaller) | `-arm64-tv.apk` |
+| Fire TV or older 32-bit boxes (smaller) | `-armv7-firetv.apk` |
 | Windows | `-windows-setup.msi` (or the portable zip) |
 | Linux | `-linux-x64.tar.gz` |
 
