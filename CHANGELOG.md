@@ -2,6 +2,25 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.40 (December 16, 2026)
+
+Evens out the volume, keeps your phone and TV in sync, opens faster on Windows, and closes security gaps.
+
+### New
+
+- **Even out the volume:** brings loud commercials and quiet voices closer together, on live TV, movies and shows. Off to start with; turn it on in Settings, Playback.
+- **Night mode:** holds back explosions and loud music and lifts quiet voices. It's in the player's options menu too, and can go on a remote button.
+- **Keep in sync:** your phone can keep favorites, watch progress, recent channels, teams, game alerts and hidden or reordered lists the same on your TV or computer. Turn it on in the phone's Remote screen. It works over your home Wi-Fi only, nothing is stored online, and both devices need 1.40.
+- **TV home screen:** on Android TV and Google TV, what you're partway through and your favorite channels can show on the TV's own home screen. Fire TV doesn't have these rows.
+- **Ask about your team:** in Search, say or type "when do the Leafs play next" or "NFL standings", as well as asking for a score.
+
+### Better
+
+- **Windows opens faster:** about a third less time from double-click to window on our test laptop. The download is a little bigger because of it.
+- **Android and Linux:** less work at start-up, and quicker matching of channel names in voice search.
+- **Security:** sign-ins for media servers stay with your own server, other apps on a TV can't read your channel names, update files and links are checked more strictly, and broken messages or backups can't harm the app.
+- **Profiles with a PIN** only sync with a profile that has the same name and the same PIN.
+
 ## 1.39 (December 16, 2026)
 
 Send a game to your TV from the phone, ask for any score, and fixes for Silo, Send to TV and the mini guide.
