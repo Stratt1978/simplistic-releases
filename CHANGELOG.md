@@ -2,6 +2,22 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.41 (December 16, 2026)
+
+Record to an external drive, set a TV background from your phone, and Simplistic opens again after an update on a TV.
+
+### New
+
+- **Record to an external drive:** choose a USB drive, SD card or, on a computer, any folder in Settings, Recordings, Save to. New recordings and downloads go there first, with a storage limit of their own.
+- **Never miss a show:** if the drive isn't there, fills up or is pulled out, the recording carries on in the device's own storage. Recordings cut off by the app closing also carry on when it opens again.
+- **Add a background picture from your phone:** on a TV, scan a QR code, choose a photo, and it appears on the TV.
+
+### Fixed
+
+- **Adding a background picture** closed the app on TVs that have no photo picker.
+- **After an update on a TV,** Simplistic closed and never came back. It now opens again by itself if you allow "Display over other apps", or the installer shows an Open button. This starts with the update after this one.
+- **Recordings** stop before they fill up the device.
+
 ## 1.40 (December 16, 2026)
 
 Evens out the volume, keeps your phone and TV in sync, opens faster on Windows, and closes security gaps.
