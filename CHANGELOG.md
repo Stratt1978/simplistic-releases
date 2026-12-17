@@ -2,6 +2,16 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.43 (December 17, 2026)
+
+A small fix for updating on Windows. New in 1.42: up to 9 channels at once and M3U sign-in.
+
+### Fixed
+
+- **Updating on Windows** left a command window open after the new version was installed. It now closes by itself, including one left by the version you're updating from.
+
+Nothing else has changed since 1.42, so on other devices this update can wait.
+
 ## 1.42 (December 17, 2026)
 
 Watch up to 9 channels at once, sign in with an M3U playlist, and a new starting look in neon cyan.
