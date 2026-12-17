@@ -2,6 +2,32 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.42 (December 17, 2026)
+
+Watch up to 9 channels at once, sign in with an M3U playlist, and a new starting look in neon cyan.
+
+### New
+
+- **Multi-view with up to 9 channels** (it was 4): one big picture and the rest small. Choose a small one and it trades places with the big one, sound included. The even grid is still there, behind the button at the top. Nine channels need a provider plan that allows nine connections, a fast connection and a strong device.
+- **Sign in with an M3U playlist:** the first screen now asks how you want to sign in, with an Xtream Codes login or an M3U playlist. Paste a link or choose a file; on a TV or computer you can scan a code and type the link on your phone.
+- **M3U links with your login in them** become a full login, so the guide, movies, series and catch-up work. Other lists are sorted into Live TV, Movies and Series, and use the list's own TV guide or one you add.
+- **Neon cyan** is the starting look for new installs. If you already have Simplistic, your colors stay as they are, and Gold is still in Settings, Look, Theme.
+
+### Better
+
+- **Slimmer seek bar** on TVs, phones and tablets, in live TV and in movies and shows.
+- **Smaller recent-channel tiles** on TVs, so they cover less of the picture.
+- **Newer video player:** ExoPlayer 1.11.1, along with updates to other parts Simplistic is built from.
+
+### Fixed
+
+- **Silo, Emby and Jellyfin pages** cut off the top of the wide picture. The whole picture now shows, below the clock.
+
+### Good to know
+
+- A plain M3U list has no catch-up or account details. Its HLS channels (links ending in .m3u8) play, but can't be recorded or rewound.
+- To copy an M3U playlist to another device, both need 1.42.
+
 ## 1.41 (December 16, 2026)
 
 Record to an external drive, set a TV background from your phone, and Simplistic opens again after an update on a TV.
