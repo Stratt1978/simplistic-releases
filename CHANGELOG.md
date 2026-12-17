@@ -2,6 +2,19 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.44 (December 17, 2026)
+
+Send a message from your phone to a TV, tablet or computer in the house, and get an answer back.
+
+### New
+
+- **Send a message to a screen:** in the phone's Remote screen, tap Send a message, type it, and choose one screen or all of them. It shows at the top for 15 seconds while the show keeps playing.
+- **Quick answers:** the viewer picks OK, Coming or 5 minutes with the remote, a tap or a click. The answer comes back to your phone, even after you close the message window.
+- **Tablets can be added in Remote** like a TV, for messages, Send to TV and remote buttons. A tablet only answers while Simplistic is on its screen. On Android 17, open Settings, Startup on the tablet first and tap Allow if it says phones can't reach it.
+- **Neon cyan everywhere:** installs from before 1.42 that still have the old gold look change to neon cyan, once. A different color you picked stays, and so does a background you made yourself. To go back, choose Gold in Settings, Look, Theme.
+
+Simplistic has to be open on the screen you're sending to, on the same home network, and both devices need 1.44. Sending between a phone and a tablet has been tried for real; TVs and the Windows app have not yet, so tell us how it goes.
+
 ## 1.43 (December 17, 2026)
 
 A small fix for updating on Windows. New in 1.42: up to 9 channels at once and M3U sign-in.
