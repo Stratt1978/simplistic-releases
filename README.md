@@ -4,7 +4,8 @@ Download the newest version from **Releases** on the right.
 
 | Device | File |
 |---|---|
-| Any Android phone, tablet or TV (all in one) | `-android.apk` |
+| Any Android phone, tablet or TV (from 1.45) | `-android-arm64.apk`, or `-android-armv7.apk` for older 32-bit boxes |
+| Any Android phone, tablet or TV (all in one, larger) | `-android.apk` |
 | Phone or tablet (smaller) | `-arm64-phone.apk` |
 | Android TV / Nvidia Shield (smaller) | `-arm64-tv.apk` |
 | Fire TV or older 32-bit boxes (smaller) | `-armv7-firetv.apk` |
