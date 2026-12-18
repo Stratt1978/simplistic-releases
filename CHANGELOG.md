@@ -2,6 +2,21 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.46 (December 18, 2026)
+
+Live captions on TV boxes, your own left menu, and a switch to turn recording off.
+
+### New
+
+- **Left menu, your way:** Settings, Look, Left menu. Tick what the menu shows and move items up or down with the arrows. Settings is always there, and As designed puts it all back. The menu in the player follows the same choices.
+- **Turn recording off:** the new switch at the top of Settings, Recordings. Off, the Record buttons and Recordings in the menu go, and scheduled recordings don't run. Saved recordings stay, and pause and rewind on live TV still work.
+
+### Fixed
+
+- **Live captions on TV boxes** (onn, Fire TV and others) showed no words on channels with Dolby sound, because that sound went straight to the TV without passing through Simplistic. While captions are on, the sound is now converted by Simplistic so captions can hear it. Turning captions on during a channel restarts it once.
+
+The captions fix hasn't been tried on an onn or Fire TV yet, so tell us how it goes.
+
 ## 1.45 (December 17, 2026)
 
 Type answers to messages, carry on watching on another TV, the doorbell on your TV, time limits for children, close-game alerts, an idle screen and live captions.
