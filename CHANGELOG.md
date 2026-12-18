@@ -2,6 +2,22 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.45 (December 17, 2026)
+
+Type answers to messages, carry on watching on another TV, the doorbell on your TV, time limits for children, close-game alerts, an idle screen and live captions.
+
+### New
+
+- **Type an answer to a message:** next to OK, Coming and 5 minutes there is now Type. It opens the keyboard while the show keeps playing, and the whole answer goes back to the phone.
+- **Close-game alerts:** a notice over whatever is on when a game is close near the end, with Watch to switch to it on its best working channel. Starts with your own teams only; change it in Settings, Sports and alerts.
+- **Follow me:** open Simplistic on another TV and it offers to carry on from the same spot, and the first TV stops. Settings, Startup and remote.
+- **Time limits for children:** set minutes a day on a child's profile. A warning comes 5 minutes before the end, then a Time's up screen. The grown-ups' PIN or a paired phone adds 15 minutes.
+- **Doorbell on the TV:** when someone rings, your phone passes the doorbell app's alert to the screens you pick, with a short chime, while the show keeps playing. Works with Ring, Google Nest, Reolink, Eufy and others. It's an alert, not live video. Settings, Doorbell on the phone.
+- **Idle screen:** on TVs and computers, after 5 minutes with nothing playing and nothing pressed, the time and the day's games with live scores. Any button closes it.
+- **Live captions (Android):** writes what's being said on channels with no captions of their own. English only, with the ExoPlayer engine. Off to start with; the first time it downloads about 65 MB. Settings, Playback, or the player's menu.
+
+Messages, Follow me and the doorbell need Simplistic 1.45 on both devices, on the same home network. Typed answers have been tried between a phone and a tablet. The other new features have only been checked with made-up data so far, not yet on real TVs, real games or a real doorbell, so tell us how it goes.
+
 ## 1.44 (December 17, 2026)
 
 Send a message from your phone to a TV, tablet or computer in the house, and get an answer back.
