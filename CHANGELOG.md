@@ -2,6 +2,25 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.47 (December 18, 2026)
+
+Record at home from anywhere, recordings on a network share, steadier captions and text sizes that work on TV boxes.
+
+### New
+
+- **Record at home while you're away:** pick a device at home (a TV box or a Windows PC left on) in Settings, Recordings, Record at home. Record buttons then ask "On this device" or "At home". A note says when home has it, when it starts and when it's done, and what you sent is under At home in Recordings, with Cancel. It goes through a free relay (ntfy.sh), locked with a key only your phone and home device have.
+- **Recordings and downloads on a network share:** Settings, Recordings, Save to, Network share. Find your NAS or PC, or type its address, and sign in (kept encrypted). Files go straight to the share, and every device with Simplistic lists and plays them.
+- **Windows stays awake while recording:** the screen can still turn off, but the PC doesn't fall asleep in the middle of a show.
+
+### Fixed
+
+- **Live captions:** the top line sometimes froze. Captions now roll up, two lines at a time.
+- **Some channels recorded only a few kilobytes:** providers that send a channel in short pieces (HLS) gave a file with no picture. Simplistic now fetches each piece and saves them in order.
+- **Text size on TV boxes** (onn, Fire TV and others) hardly changed anything. Each size now changes all the text by the full amount, and on TVs the sizes are further apart.
+- A recording that should start straight away while Simplistic is in the background now starts a few seconds later instead of failing.
+
+The text size fix hasn't been tried on an onn or Fire TV yet, and the network share hasn't been tried against a real NAS, so tell us how they go.
+
 ## 1.46 (December 18, 2026)
 
 Live captions on TV boxes, your own left menu, and a switch to turn recording off.
