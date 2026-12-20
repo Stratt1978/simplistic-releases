@@ -2,6 +2,29 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.48 (December 19, 2026)
+
+Spoiler-free scores, your phone's guide changes the TV's channel, a weather and news ticker, and translated captions.
+
+### New
+
+- **Spoiler-free:** games you're recording, or recorded and haven't watched to the end, show no score anywhere: the ticker, the scores panel, Sports, game stats, guide titles and alerts. You still see the teams and the clock. Show or hide one game by hand on its page in the scores panel. On by default; Settings, Sports.
+- **Your phone's guide changes the TV:** on the phone, Remote, Guide opens the guide, and tapping a channel switches the TV to it straight away. Or tap the TV button at the top of Live TV to do the same from the usual guide.
+- **Weather and news ticker:** the weather where you live (type a city or ZIP), weather warnings (US) and headlines from BBC, NPR, ABC, CBS, NBC, Fox, CNN, CBC or Al Jazeera, along the bottom of every tab and over the video. Keep it on all the time, or put it in the score ticker so there's one bar at the top. Off until you turn it on in Settings, Sports.
+- **Translate captions:** live captions and a channel's or movie's own subtitles in the language you pick, translated on the device. Settings, Playback.
+- **Multi-view from more than one playlist:** pick channels from any of your playlists. Hold OK on a picture to close it or close them all.
+- **Bigger scores panel** with each channel's picture size (4K, 1080p, 720p, SD).
+- **Guide info follows the highlight:** moving up and down the guide shows that channel's show, not just the one playing.
+- **Even out volume is on for everyone:** channels play at about the same loudness. Dolby sound is left alone.
+
+### Fixed
+
+- **No seek bar on some channels** (often on Fire Stick): channels the provider sends in short pieces now keep a pause-and-rewind buffer too.
+- **Jittery tickers:** they slide smoothly now. On TV boxes too slow to move two bars, the weather and news join the score ticker at the top.
+- **Open network shares** no longer need a user name and password: leave them blank.
+
+Translated captions and the phone's guide haven't been tried on every kind of TV box yet, so tell us how they go.
+
 ## 1.47 (December 18, 2026)
 
 Record at home from anywhere, recordings on a network share, steadier captions and text sizes that work on TV boxes.
