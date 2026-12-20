@@ -2,6 +2,21 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.49 (December 19, 2026)
+
+Multi-view without the empty box, remote buttons in multi-view, and network share fixes.
+
+### New
+
+- **Multi-view menu:** the empty "Add channel" box is gone. Hold OK (or Menu, or a long touch) on a picture to add a channel, pick the layout (one big + small, or a grid), or close one or all. Opening an empty multi-view goes straight to picking a channel.
+- **Remote buttons in multi-view:** CH + / CH − change the channel in the picture with the sound, from the TV remote or your phone's Remote. Buttons you've set in Settings, Remote buttons (previous channel, play / pause and the rest) work there too.
+
+### Fixed
+
+- **Holding Up onto the score ticker** did nothing when it showed only weather and news. Now the highlight lands on them.
+- **Picking a network share's folder on a TV** threw the highlight back up to the user name box, and could fail with "Timeout expired". The folder is checked on a fresh connection now, and any problem shows right under it.
+
+The network share fix and the multi-view remote buttons haven't been tried on a TV box yet, so tell us how they go.
 ## 1.48 (December 19, 2026)
 
 Spoiler-free scores, your phone's guide changes the TV's channel, a weather and news ticker, and translated captions.
