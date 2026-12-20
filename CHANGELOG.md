@@ -2,6 +2,13 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.51 (December 20, 2026)
+
+Recordings go straight onto your network share.
+
+### New
+
+- **No more "here or at home?"** when a device saves to a network share: Record puts it straight onto the share when it can reach it, so the PC with the share only needs to be on (Simplistic doesn't have to be open there). Away from home, where the share can't be reached, your device at home records it instead, as before.
 ## 1.50 (December 20, 2026)
 
 Recording to a network share works now.
