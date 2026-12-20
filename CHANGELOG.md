@@ -2,6 +2,24 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.52 (December 20, 2026)
+
+All your playlists down the left, favourites from every service, and recordings that keep going.
+
+### New
+
+- **Playlists on the left:** with more than one playlist, Live TV, Movies and Series list them all down the left, each with its categories underneath. OK (or a tap) on a playlist's name folds or opens it, and Simplistic remembers how you left each one. Down past the last one goes back to the top, and Up past the top goes to the bottom. On Live TV the playlist switch at the top isn't needed any more.
+- **Settings, Playlists and guide, Playlists on the left:** change their order, hide one from the left (it still opens from the playlist screen), and Reset order.
+- **Move a category to another provider:** hold OK (or a long touch) on a Live TV category and pick Move to, or use the Move to button in Settings, Hide and reorder. It then shows under that provider only, and you can put it anywhere in that provider's list with the arrows. Its channels still play from their own service. Move it back the same way.
+- **Favourites from every service:** ★ Favorites (the Favorites tab and the category in Live TV) shows the channels you've starred in all your playlists, each with a small tag naming its service. CH + / CH − in the player go through all of them, switching service when needed.
+- **Pick record times:** on a channel with no guide, Record asks from what time to what time (1:00 PM to 3:00 PM, say). A later start is scheduled; a start that's now or past records right away. The Record menu has Pick times too.
+- **Messages from your provider:** when your provider sets a message in their panel, it shows once as a pop-up. OK closes it for good; it only shows again if they change it.
+- **Sports:** holding Back on a game in the preview plays it full screen, as in the TV guide.
+
+### Better
+
+- **Recordings keep going when a stream stalls:** Simplistic keeps reconnecting until the show's end time instead of giving up after a few tries. For a game, if the channel stays down for a minute, the recording carries on from another channel showing the same game.
+
 ## 1.51 (December 20, 2026)
 
 Recordings go straight onto your network share.
