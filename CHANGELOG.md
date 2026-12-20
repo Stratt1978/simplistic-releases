@@ -2,6 +2,15 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.50 (December 20, 2026)
+
+Recording to a network share works now.
+
+### Fixed
+
+- **Network share said "file is a directory"** when you picked the share, so recordings couldn't go there. Downloads to a share failed the same way. Both work now, and recordings no longer leave an empty "x" folder on the share.
+
+Tell us how recording to a share goes on your TV box.
 ## 1.49 (December 19, 2026)
 
 Multi-view without the empty box, remote buttons in multi-view, and network share fixes.
