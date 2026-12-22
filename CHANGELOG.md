@@ -2,6 +2,20 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.55 (December 22, 2026)
+
+Suggestions for what you watch, catch up on a game, and notices from your provider.
+
+### New
+
+- **Suggestions above the guide:** a row at the top of Live TV and Favorites with the channels you usually watch at this time and day ("You usually watch"), and the next airings of series you follow, record or have reminders for ("Your shows tonight"). Choose one to play it, or Remind me / Record for one still to come. Learned on the device only, never uploaded. Turn it off or clear it in Settings → Look.
+- **Catch me up:** join a game more than 10 minutes in and a small note offers to catch you up. You get the score and the key plays so far; jump back to any of them, or play them all (20 seconds each), then go back to live. Also in the channel menu and on the phone's player buttons. Jumps reach as far back as the channel can rewind; a ±10 s nudge moves them if they land early or late. Turn the note off in Settings → Sports.
+- **Notices from your provider:** if you signed in with your provider's link, they can post a notice when something is down ("Sports channels down, fixing now"). It shows once as a pop-up, and a channel it covers that won't play says "Known problem". You'll see when it's fixed. Simplistic checks every 15 minutes, and right away when a channel fails. Notices are signed by the provider panel, so they can't be faked.
+
+### Better
+
+- **Swipe away "Carry on here":** on a phone, swipe the "Playing on …" card sideways to put it away. It comes back only when that screen plays something else.
+
 ## 1.54 (December 22, 2026)
 
 Sign in with a link from your provider.
