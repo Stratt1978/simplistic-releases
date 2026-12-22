@@ -2,6 +2,13 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.54 (December 22, 2026)
+
+Sign in with a link from your provider.
+
+### New
+
+- **Provider sign-in links:** providers can now send a link or QR code instead of a server address. Opening it on a phone or tablet opens Simplistic's sign-in with the provider's name and logo and their server already filled in, so you only type your username and password. On a TV, paste the link into the Server box (on the TV, or on the phone page from the TV's sign-in code). Simplistic only accepts genuine links: a link that has been changed is ignored. "Not this provider? Use another server" is there if you need it.
 ## 1.53 (December 21, 2026)
 
 Older Fire Sticks, other days in the guide, and a smaller download.
