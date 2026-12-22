@@ -2,6 +2,25 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.53 (December 21, 2026)
+
+Older Fire Sticks, other days in the guide, and a smaller download.
+
+### New
+
+- **Older Fire TV Sticks:** Simplistic now installs on Android 7.1 (Fire OS 6), such as the Fire TV Stick 2nd generation, the Basic Edition and many first 4K sticks. Before, they said "There was a problem parsing the package". On those boxes picture-in-picture, the TV home-screen rows and evening out VLC's sound aren't available (their Android doesn't have them).
+- **Other days in the TV guide:** the guide now holds the next 3 days as well as the last 3. With a remote, keep pressing Right past midnight to go on to tomorrow, or Left past the start of the day to go back. On a phone, swipe on past the end of the day, or tap the arrows beside "Today". Set reminders and recordings days ahead.
+- **A channel's days in the channel list:** while watching, press Left for the channel list, then Right on a channel (on a phone, its calendar button): its shows from 3 days back to 3 days ahead. OK plays what's on, plays an aired show from catch-up, or offers Remind me and Record for one still to come.
+- **Translated subtitles in Silo:** a movie's or show's text subtitles in the Silo tab come in your caption language too (Settings, Playback, Translate captions).
+
+### Better
+
+- **Smaller download:** the caption translator isn't inside the app any more. It downloads once, the first time you pick a caption language (about 12-16 MB). The phone file is about 30 MB smaller.
+- **Old guide files are cleared away:** guides of removed playlists and guide downloads that were cut short no longer stay on the device.
+
+### Fixed
+
+- Show times in the guide showed odd characters ("â€“") instead of a dash.
 ## 1.52 (December 20, 2026)
 
 All your playlists down the left, favourites from every service, and recordings that keep going.
