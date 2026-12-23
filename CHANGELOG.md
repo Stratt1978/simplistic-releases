@@ -2,6 +2,21 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.56 (December 22, 2026)
+
+"Hey Google, play …", easier to see, and your provider's colours.
+
+### New
+
+- **"Hey Google, play ESPN on Simplistic":** on Android phones and TVs, Google Assistant plays the best working version of the channel straight away. "Play the Lakers game on Simplistic" plays a working channel showing the game.
+- **High contrast and Bigger highlight:** two new switches in Settings → Look. High contrast gives white text on black with solid panels and stronger colours. Bigger highlight draws a thicker outline round whatever the remote is on.
+- **Your provider's colours:** if you signed in with your provider's link and they picked a colour on their panel, Simplistic uses it while their playlist is open, with their logo at the top of the menu. Turn it off in Settings → Look → Use my provider's colours.
+- **Notices for one service:** providers with more than one service can send a notice to the customers of just one of them.
+
+### Better
+
+- **Screen readers:** buttons that show only a picture now say what they do in TalkBack, including the menu on narrow screens.
+
 ## 1.55 (December 22, 2026)
 
 Suggestions for what you watch, catch up on a game, and notices from your provider.
