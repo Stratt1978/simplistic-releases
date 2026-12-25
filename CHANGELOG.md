@@ -2,6 +2,23 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.57 (December 25, 2026)
+
+Cast to any TV, severe weather alerts, a remote for iPhones, and four more languages.
+
+### New
+
+- **Cast to any TV:** send a channel, movie or episode from your phone or tablet to a Chromecast or a TV with Google Cast built in. The TV doesn't need Simplistic. Pause, skip and change the volume from the bar at the bottom of the phone. The phone passes the picture on unchanged, so keep it on and on Wi-Fi. If the TV can't play a format, it says so.
+- **Severe weather alerts:** tornado, flash flood, severe thunderstorm and other dangerous warnings for your area pop up in red over whatever is on, with a chime, even with the ticker off. Press OK for the full text. Set your place in Settings → Sports and alerts → Weather location, and use Try it to see and hear a test. US places only, and only while Simplistic is open, so keep your phone's emergency alerts on too.
+- **Remote for iPhones and guests:** scan a code on the TV and a remote opens in the phone's browser, with nothing to install. The TV asks first: Just today, or Always. It's in Settings → Startup and remote.
+- **Spanish, French, Portuguese and Arabic:** choose in Settings → Look → Language. Arabic runs right to left. Silo's own screens and text from your provider stay as they are.
+
+### Better
+
+- **4K movies pause less:** movies keep more ready ahead of time, on Android boxes that have the memory for it and on Windows and Linux.
+- **Left in the TV guide:** from a show that's on now, Left goes to the channel name and then to the categories, instead of back through every earlier show. Hold Left for earlier shows and yesterday. The Back button now reaches the categories even when that playlist is folded up or the category is hidden.
+- **Smaller pop-ups:** reminders and alerts now sit in the upper right corner instead of covering the picture.
+- **Rows on the TV's home screen:** if the TV is hiding your favorites row, Simplistic asks once whether to show it.
 ## 1.56 (December 22, 2026)
 
 "Hey Google, play …", easier to see, and your provider's colours.
