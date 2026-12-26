@@ -2,6 +2,20 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.58 (December 26, 2026)
+
+A VPN inside the app, with a choice of what uses it.
+
+### New
+
+- **VPN:** connect to the VPN service you already have, right inside Simplistic. It takes OpenVPN UDP (.ovpn) and WireGuard (.conf) files from your service's website, on phones, TVs, Windows and Linux. Add a file on the device, or scan a code and send it from your phone. It connects only when you press Connect. If it drops, everything that uses it waits and carries on when it's back. It's in Settings → VPN.
+- **Split tunneling:** live channels always use the VPN while it's on. For everything else you choose: movies and series from each playlist, Silo, Emby and Jellyfin, downloads, the TV guide, scores and weather, and websites you list. On Android you can also let other apps use the VPN.
+- **Hide all in Hide and reorder:** hide every category in one press, then turn on just the ones you watch. It's under Settings → Playlists and guide.
+
+### Better
+
+- **Other days in the TV guide:** moving left into yesterday or right into tomorrow with the remote goes show by show, instead of jumping to the channel name or skipping whole days.
+
 ## 1.57 (December 25, 2026)
 
 Cast to any TV, severe weather alerts, a remote for iPhones, and four more languages.
