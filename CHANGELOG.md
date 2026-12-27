@@ -2,6 +2,26 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.59 (December 27, 2026)
+
+Pick your VPN from a list, and manage your playlists from any web browser.
+
+### New
+
+- **Playlists from the web:** add, change, remove and reorder the playlists on your TVs and phones from a web page, hide categories, choose favorites, and refresh the channels and guide. Changes show up on the TV right away, with a small message. Your playlists are locked with your password before they're sent, so the site can't read them. Create an account in Settings → Accounts and backup → Playlists from the web.
+- **Choose your VPN:** pick TorGuard, Private Internet Access, Surfshark, IPVanish or Mullvad from a list, sign in with the account you have there (for Mullvad, just your account number), and choose a country. No more looking for files. VPN Gate is in the list too: it's free and needs no account, but it's run by volunteers. It's in Settings → VPN.
+- **Connect the VPN when Simplistic opens:** a new switch in Settings → VPN, off until you turn it on. Channels and everything else that uses the VPN wait until it's connected, so nothing goes out without it.
+- **VPN in the left menu:** a shield below Sports that opens the VPN page and shows how it's going: green when connected, an amber dot while connecting, red when it stopped. You can hide it in Settings → Look → Left menu.
+- **NewsNation headlines** in the weather and news ticker. Turn them on in Settings → Sports and alerts → News headlines.
+
+### Removed
+
+- **Even out the volume** is gone. Channels play as loud as your provider sends them. Night mode is still there if you want loud moments held back.
+
+### Fixed
+
+- **VPN files that didn't connect:** OpenVPN files with only a user name and password, and no certificate of your own, stopped with an error. Most VPN services make theirs that way. Files you already added work now too.
+
 ## 1.58 (December 26, 2026)
 
 A VPN inside the app, with a choice of what uses it.
