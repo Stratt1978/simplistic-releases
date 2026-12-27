@@ -2,6 +2,22 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.60 (December 27, 2026)
+
+Manage family and friends' playlists from your own web page, and a channel's past and coming days with the remote.
+
+### New
+
+- **Manage other people's playlists:** look after the TVs and phones of family and friends from your own web page. On their device: Settings → Accounts and backup → Let someone manage this device shows a code. You type it on your page under Add a person, and they press Allow. After that you can add, change and remove their playlists, also when they're away. They see who changed what, and can stop it at any time.
+- **Send a playlist to several devices at once:** fill in the server, user name and password once, tick who gets it, and send. A device that's off gets it when it's next opened.
+- **Always start on the same channel:** Settings → Startup and remote. Switch it on, pick the channel, and it plays every time the app starts, whatever you watched last.
+- **TV home screen (Android TV, Google TV):** a **New movies** row, latest releases first, and a **Favorite series** row, both from your Silo, Emby or Jellyfin server. They take the place of the favorite channels row. Pick a title to open its page. Favorites are the ones you've marked in Silo, Emby or Jellyfin. Fire TV can't show these rows.
+
+### Fixed
+
+- **A channel's other days, with a remote:** in the channel list (Left while watching), Right on a channel now opens its shows from 3 days back to 3 days ahead. It used to close the list instead. Left and Right change the day; OK plays a show that has aired from catch-up, or offers Remind me and Record for one still to come.
+- **Crash in the background:** on Android, the app could stop when the system woke it for a background job while it was closed.
+
 ## 1.59 (December 27, 2026)
 
 Pick your VPN from a list, and manage your playlists from any web browser.
