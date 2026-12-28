@@ -2,6 +2,32 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.61 (December 27, 2026)
+
+Read your Silo ebooks, on the TV too, and put movies and episodes in multi-view.
+
+### New
+
+- **Ebooks from Silo:** a new **Ebooks** button on the Silo page, next to Audiobooks. Read on your phone, tablet, computer or TV, where two pages show side by side and Left and Right turn them. Choose the text size, the page color and the font, jump to a chapter, and add bookmarks. Your place is kept in Silo, so you can go on reading on another device. Download a book to read without internet. EPUB books open, and Kindle ones when your Silo server converts them; PDFs, comics and copy-protected books don't.
+- **Movies and episodes in multi-view:** from your playlist's Movies and Series, and from Silo, Emby or Jellyfin, next to your channels. The picker has a tab for each, and every movie, show and episode page has an **Add to multi-view** button. A title starts where you left off and your place is kept, also on the server. When an episode ends, the next one follows in the same picture. With the remote: press OK on the picture with sound, then Left and Right skip and OK pauses. Silo, Emby and Jellyfin don't use a connection of your TV provider; movies and series from your playlist do. **Add to multi-view** opens it straight away and asks what to put beside it.
+- **Posters behind the page**, in your playlist's Movies and Series and in Silo and Emby / Jellyfin. Move onto a movie or show with the remote (or the mouse) and its poster fills the background.
+- **TMDB scores on Silo posters**, and on each title's page. Emby and Jellyfin posters show the server's own score with a star.
+- **New opening:** gold dust spins into a ring and falls into the S, then the ring opens and you fly through it into the app. Any button or tap still skips it, and it can be turned off in Settings, Look. Slower devices keep the simple one.
+- **Release dates in Silo and Emby / Jellyfin:** movies and shows now show the full date under their poster and on their page, not only the year, and each episode shows when it was first on. Titles you can request in Silo have it too. When a server only knows the year, you see the year.
+
+### Fixed
+
+- **TV guide with several playlists:** each playlist's guide now updates on its own. Before, only the open playlist's guide was updated, so when that service had expired, no guide was. Settings → Playlists and guide → TV guide → Update guide does them all and shows how each one went.
+- **Settings, Provider account:** shows every playlist's account, not only the one that's open: when it ends, its status and the connections in use.
+- **Menu while watching** (Left again in the channel list): now has everything the home page's menu has. Silo, Emby and your profile were missing, and Remote on phones.
+- **Silo, Skip credits:** OK now presses the lit-up button instead of pausing. It starts the next episode, or closes the movie when nothing comes after the credits. Skip intro and Skip recap work the same way.
+- **Multi-view:** no more bluish tint over the picture the remote is on, only its border. With one picture open, Back leaves multi-view at once.
+- **Silo:** going from one title straight to the next could cut off the new one, because both used the same private link. Each has its own now.
+
+### Security
+
+- **Phone pages:** the QR sign-in page and the browser remote follow stricter rules about what they may load.
+
 ## 1.60 (December 27, 2026)
 
 Manage family and friends' playlists from your own web page, and a channel's past and coming days with the remote.
