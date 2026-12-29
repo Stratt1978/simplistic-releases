@@ -2,6 +2,16 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.62 (December 29, 2026)
+
+### New
+
+- **PDF books from Silo:** they open in the book reader now, next to EPUB. Turn pages the same way; a wide screen shows two side by side. Zoom in with two fingers or the **Zoom in** button (press OK or tap the middle), then move over the page with the arrows or a finger. Read it in its own colors, on warm paper or dark. Your place, bookmarks and downloads work as with other books. On Windows and Linux you can also jump to the PDF's chapters; on Android the list shows its pages. PDFs that need a password don't open.
+
+### Fixed
+
+- **Bookmarks made on Silo's website** now open at the right spot in ebooks, not at the start.
+
 ## 1.61 (December 27, 2026)
 
 Read your Silo ebooks, on the TV too, and put movies and episodes in multi-view.
