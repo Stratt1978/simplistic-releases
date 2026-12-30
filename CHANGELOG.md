@@ -2,6 +2,18 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.66 (December 30, 2026)
+
+### New
+
+- **Song and album cover for SiriusXM stations** in a TV playlist. They send no song names themselves, so xmplaylist.com is asked what the station you're on is playing. The Album covers switch in Radio, Sources turns it off.
+- **The station's logo** from your playlist sits in the upper right corner over an album cover, and fills the radio screen when there's no cover to show.
+- **Delete a playlist** (Settings > Playlists and guide): every playlist has its own Delete button. It asks first, and the others stay as they are.
+
+### Fixed
+
+- **Translated captions read as sentences.** Live captions and closed captions were translated in the pieces that fit on screen, so many languages came out word for word. Each sentence is now translated whole.
+
 ## 1.64 (December 30, 2026)
 
 ### New
