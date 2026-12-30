@@ -2,6 +2,25 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.63 (December 29, 2026)
+
+### New
+
+- **Comics from Silo:** CBZ comics open in the book reader. A wide screen shows two pages side by side, and a picture drawn over two pages gets the screen to itself. **Panel by panel** (press OK or tap the middle) fills the screen with one panel at a time; pages without clear gaps between the panels show whole. **Right to left** is for manga, is remembered for the whole series, and comes on by itself when the comic's file asks for it.
+- **Comic and manga series:** a page with every volume and chapter and how far you are in each. After the last page, go straight on to the next one.
+- CBR comics that are really zip files inside open too. True RAR ones don't.
+- **Read aloud:** EPUB books are read to you by your device's own voice (press OK or tap the middle, then **Read aloud**). The sentence being read is highlighted, the pages turn by themselves, and turning one yourself takes the voice along. Choose the voice and the speed. On a phone it goes on with the screen off. Only voices that work without the internet are used, so nothing of the book leaves the device.
+- **Radio** (left menu): thousands of free stations from all over the world, by popularity, country or kind of music, with one search over everything. It also finds the radio channels in your TV playlists, and you can add your own stations and station lists (M3U, PLS). It stays on while you go round the app, shows the song when the station sends it, and has a sleep timer. On a phone it goes on with the screen off. The stations come from Radio Browser, a public list; Sources turns each place on or off.
+- **Search in Silo ebooks and audiobooks:** a search box over the whole library on your server.
+- **Home cameras in multi-view:** watch the front door beside the game. Works with cameras that have a link (RTSP), such as Reolink, Tapo, Amcrest, Hikvision and some Eufy ones. Ring cameras work through go2rtc, a free helper program on a computer at home. Cameras use none of your provider's connections, and their passwords are kept encrypted.
+- **Network check** (Settings > Network check): measures your download and upload speed and how steady the connection is, asks your TV providers and media servers how fast they answer, and says in plain words what's slow. It can also play a channel for 8 seconds, without picture or sound, to see if it comes in without pauses. The speed test is Cloudflare's.
+- **Captions and translation** in the channel menu (hold OK while watching): turn the channel's own captions on or off, turn on live captions, and pick the language to translate into. The same choice is in the movie menu, and in Silo's subtitle menu on phone and TV. Translating works on Android with the ExoPlayer engine.
+
+### Fixed
+
+- **Translated closed captions:** a channel's own captions often stayed in the original language while someone was talking. They're now translated as they come, a moment behind.
+- **Windows and Linux:** the window no longer opens partly behind the taskbar on smaller screens, which hid the bottom of the page.
+
 ## 1.62 (December 29, 2026)
 
 ### New
