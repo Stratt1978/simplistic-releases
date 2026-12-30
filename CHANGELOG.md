@@ -2,6 +2,22 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.64 (December 30, 2026)
+
+### New
+
+- **Album covers in the radio:** when a station sends the song's name, its cover shows in the bar at the bottom, on the lock screen, and over the whole radio screen (on a TV, the whole cover with a soft blur of it behind). Only the song's name is looked up, in Apple's iTunes search. Radio, Sources turns it off.
+- **Choose what the idle screen shows** (Settings > Startup and remote, on TVs and computers): the clock, date, weather, today's games, news headlines, the radio's song, and your own background photos, each on or off.
+- **Russian:** choose it in Settings > Look > Language, next to English, Spanish, French, Portuguese and Arabic.
+
+### Fixed
+
+- **Settings and back:** opening Settings while watching a channel now brings you back to that channel, not to Home.
+- **Always start on the same channel:** picked in Favorites, it now opens in Favorites, and channel up and down go through your favorites. If you picked your channel before this version, pick it once more.
+- **Live captions and translation on Android 17:** they couldn't start there.
+- **Captions come sooner:** the caption engines load while the channel is still starting, and translated live captions keep up while someone talks.
+- **Turning on live captions or translation** switches to the ExoPlayer engine by itself, right away.
+
 ## 1.63 (December 29, 2026)
 
 ### New
