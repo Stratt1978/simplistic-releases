@@ -2,6 +2,20 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.68 (December 31, 2026)
+
+### New
+
+- **Take titles out of Continue watching.** Hold a poster in the Continue watching row and choose Remove from Continue watching: in Movies, Series, Silo, Emby and Jellyfin. Your place is kept (except on Jellyfin, which can only clear it), and watching the title again brings it back.
+- **Take shows off "Your shows"** above the guide: hold a tile and choose Remove from Your shows. For a channel you usually watch, it's Don't suggest this channel.
+- **Screensaver sections** (Settings > Startup and remote): turn the screensaver off in the sections you pick, such as Radio. It used to be called the idle screen.
+- **Hold Back in the guide** for a little under a second, and the channel in the preview goes full screen by itself. A short press works as before.
+
+### Fixed
+
+- **Silo collections open again.** They showed an error instead of their titles.
+- **Resume last channel goes back to where you picked it.** A channel picked in Favorites opens in Favorites again, not in its own category.
+
 ## 1.67 (December 30, 2026)
 
 ### New
