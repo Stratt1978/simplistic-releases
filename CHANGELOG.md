@@ -2,6 +2,16 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.67 (December 30, 2026)
+
+### New
+
+- **A channel's shows beside the mini guide.** On a live channel, press Left and rest on a channel: its shows open next to the list. Press Right to go in. Up goes back through earlier shows and days, Down goes ahead (3 days each way), and holding either goes fast. Right again jumps to the next day and onto the row of days. OK plays a show that's on, plays an aired one from the start on channels with catch-up, or offers Remind me and Record for one still to come. On TVs, computers and wide screens; phones keep the calendar button.
+
+### Fixed
+
+- **Earlier days stay in the guide.** When a provider's guide only starts today, each update used to clear what came before. Aired shows are now kept for 3 days, and the provider is asked for a channel's earlier shows when you open them.
+
 ## 1.66 (December 30, 2026)
 
 ### New
