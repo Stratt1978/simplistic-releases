@@ -2,6 +2,21 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.72 (January 1, 2027)
+
+### New
+
+- **Hold Down to reach the weather and news ticker.** Watching full screen, hold Down (or Up, when no scores are showing along the top). In the tabs, keep holding until the list ends. OK on the weather opens the radar; OK on a headline opens the new News page. A single press still changes channel.
+- **News page.** The latest headlines from the news services you picked, each with a short summary. On a TV, scan the code with your phone to read the full story.
+- **Weather that follows you** (phones and tablets). Turn on Follow this device and the weather location becomes the town you're in, checked while the app is open. Off to start with, and it uses only your approximate location.
+- **Send this town to your TV.** One button on the phone sets the TV's weather location.
+- **Earthquake notices.** Once a weather location is set, a small silent notice tells you about an earthquake you might have felt there. It comes some minutes after the shaking: news, not a warning. Turn it off in Settings > Sports and alerts.
+- **Event names in the guide.** When a channel has no guide, its row shows the event from the channel's name with its start time, so you can see what's on PPV and event channels. It stays in sight while you scroll.
+
+### Fixed
+
+- **Weather radar on phones held upright:** it could flicker and never show the map. The map now stays put, and shows each piece as it arrives.
+
 ## 1.71 (January 1, 2027)
 
 ### New
