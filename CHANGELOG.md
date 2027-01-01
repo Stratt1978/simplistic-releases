@@ -2,6 +2,13 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.71 (January 1, 2027)
+
+### New
+
+- **A fuller Pregame page.** It now shows each team's chance to win, top players side by side, team stats, and where the game is and who shows it. NBA, NFL and NHL games also list each team's usual starters, with injured players marked. The top is in the teams' colors.
+- **Catch up to live.** After a pause or rewind, this button under the seek bar (also in the channel menu) plays the channel at 1.25× until it's live again, so nothing is missed. Press it again to stop. Dolby and DTS sound is converted by Simplistic while it catches up, because it can't be sped up on its way to a soundbar.
+
 ## 1.70 (December 31, 2026)
 
 ### New
