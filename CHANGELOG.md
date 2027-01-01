@@ -2,6 +2,20 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.70 (December 31, 2026)
+
+### New
+
+- **Rain notices.** Once a weather location is set, a small silent notice says when rain or snow is about half an hour away, going by the radar. OK opens the radar. It's an estimate, for the US mainland only. Turn it off in Settings > Sports and alerts.
+
+### Changed
+
+- **Weather radar is always in the menus,** and asks for your city or ZIP if none is set. It used to stay hidden until you had set one.
+
+### Fixed
+
+- **Weather radar on TV boxes with older Android** (the Nvidia Shield, for one): it said "The radar couldn't be loaded". Those boxes don't know the newer security certificate of the radar's server, so the app now brings it along.
+
 ## 1.69 (December 31, 2026)
 
 ### New
