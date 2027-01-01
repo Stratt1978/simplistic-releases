@@ -2,6 +2,19 @@
 
 What changed in each version, newest first. Downloads are on the [releases page](https://github.com/Stratt1978/simplistic-releases/releases).
 
+## 1.69 (December 31, 2026)
+
+### New
+
+- **Weather radar.** A moving rain map of your area, full screen, showing the last 50 minutes, with any storm warning at the top. Open it from the weather in the score ticker, a storm alert, the player's menu, or Settings > Sports and alerts. Set your Weather location first. US mainland only, and it shows what has happened, not a forecast.
+- **Pregame page.** Pick a game that hasn't started and choose Pregame: a countdown, its channels, each team's last five games, injuries and players to watch, with Remind me and Record. Soccer and baseball lineups and hockey's expected goalies show once they're known.
+- **Skip intro at the right moment** in your playlist's series (Android, ExoPlayer engine). Let the intro play in two episodes of a show; from the next one on, Skip intro knows where it starts and ends. It works by comparing the sound, on your device.
+- **Open by itself on a TV** (Settings > Startup and remote): when the TV starts up, when it wakes up, or both. Off to start with. Not on phones or computers.
+
+### Fixed
+
+- **4K HDR channels on TV boxes:** the app could freeze for several seconds while the TV switched to HDR. It now waits for the picture to come back.
+
 ## 1.68 (December 31, 2026)
 
 ### New
